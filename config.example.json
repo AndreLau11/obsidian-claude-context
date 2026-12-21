@@ -1,0 +1,11 @@
+{
+  "vault": "%USERPROFILE%\\Documents\\Obsidian Vault",
+  "notaSalida": "00 Contexto Claude.md",
+  "carpetas": ["Infra", "Cumplimiento"],
+  "excluir": "\\\\(logs|progreso)\\\\",
+  "diario": "Infra\\Diario",
+  "reportes": { "carpeta": "Infra\\Reportes", "patron": "Reporte Matutino*.md" },
+  "notaVencimientos": "Cumplimiento\\Vencimientos.md",
+  "diasVencimiento": 30,
+  "notaIndice": "00 Inicio.md"
+}
