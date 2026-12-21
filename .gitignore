@@ -1,3 +1,4 @@
 # Configuracion real (rutas personales); se publica solo config.example.json
 config.json
 *.log
+.claude/
